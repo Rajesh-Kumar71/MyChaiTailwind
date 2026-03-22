@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chai Tailwind Demo</title>
+    <style>
+        body { font-family: sans-serif; background: #f9f9f9; padding: 20px; }
+        .controls { margin-bottom: 30px; border-bottom: 2px solid #ddd; padding-bottom: 15px; }
+        button { padding: 8px 16px; cursor: pointer; border-radius: 4px; border: 1px solid #333; }
+        .apply { background: #000; color: #fff; }
+    </style>
+</head>
+<body>
+
+    <div class="controls">
+        <button class="apply" onclick="ChaiEngine.apply()">Apply My Chai Styles</button>
+        <button onclick="ChaiEngine.reset()">Reset to Defaults</button>
+    </div>
+
+  
+    <div class="chai-b-2px-dashed-blue chai-br-25px chai-p-20px chai-m-10px">
+        Border: 2px Dashed Blue | Radius: 25px
+    </div>
+
+   
+    <div class="chai-d-flex chai-jc-space-between chai-ai-center chai-bg-lightgrey chai-p-15px chai-w-100% chai-br-8px">
+        <div class="chai-bg-coral chai-p-10px chai-color-white">Flex Child A</div>
+        <div class="chai-bg-teal chai-p-10px chai-color-white chai-br-50%">Circle B</div>
+        <div class="chai-bg-indigo chai-p-10px chai-color-white">Flex Child C</div>
+    </div>
+
+    <p class="chai-fs-14px chai-lh-2 chai-ta-justify chai-color-dimgray chai-mt-20px">
+        This paragraph uses custom line-height (chai-lh-2), justified text alignment, and specific margin-top. 
+        The parser converts hyphens in values to spaces for border shorthand automatically.
+    </p>
+
+    <p>One hidden &lt;div&gt; element below</p>
+    <div class="chai-w-50px chai-h-50px chai-bg-red chai-br-5px chai-m-auto"></div>
+
+    <script src="chai.js"></script>
+</body>
+</html>
